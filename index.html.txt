@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Padaria Pão Quentinho</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffe8d9;
+    }
+
+    /* ===== Cabeçalho ===== */
+    header {
+      background-color: #5a3535;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+    }
+
+    header img.logo {
+      width: 60px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .busca {
+      display: flex;
+      align-items: center;
+      background: white;
+      border-radius: 20px;
+      padding: 5px 10px;
+    }
+
+    .busca input {
+      border: none;
+      outline: none;
+      padding: 5px;
+    }
+
+    .icones {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-size: 20px;
+    }
+
+    /* ===== Banner ===== */
+    .banner {
+      position: relative;
+      text-align: center;
+    }
+
+    .banner img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+    }
+
+    .banner .texto {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 10px;
+      border-radius: 10px;
+      font-size: 18px;
+    }
+
+    /* ===== Selo Promocional ===== */
+    .selo {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #ff7e01;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    /* ===== Seções ===== */
+    section {
+      margin: 20px;
+    }
+
+    section h2 {
+      margin-bottom: 10px;
+      color: #5a3535;
+      font-size: 22px;
+    }
+
+    /* ===== Carrossel ===== */
+    .carrossel {
+      display: flex;
+      overflow-x: auto;
+      gap: 15px;
+      padding-bottom: 10px;
+      scrollbar-width: thin;
+    }
+
+    .item {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      min-width: 160px;
+      flex: none;
+      padding: 10px;
+      transition: transform 0.2s;
+    }
+
+    .item:hover {
+      transform: scale(1.05);
+    }
+
+    .item img {
+      width: 100px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .item h3 {
+      font-size: 16px;
+      margin: 5px 0;
+    }
+
+    .item p {
+      color: #333;
+      font-weight: bold;
+    }
+
+    /* ===== Rodapé ===== */
+    footer {
+      background-color: #5a3535;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header>
+    <img src="assets/imagens/logo.png" alt="Logo Padaria" class="logo">
+    <nav>
+      <a href="#">Ver Mais</a>
+      <a href="#">Meus Cupons</a>
+    </nav>
+    <div class="busca">
+      <input type="text" placeholder="Buscar">
+    </div>
+    <div class="icones">
+      <span>👤</span>
+      <span>🛒</span>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <div class="banner">
+    <img src="assets/imagens/torta_de_frango.jpg" alt="Torta de Frango">
+    <div class="selo">Frete Grátis na primeira compra</div>
+    <div class="texto">
+      <h3>Torta de Frango</h3>
+      <p>Por apenas R$13,50</p>
+    </div>
+  </div>
+
+  <!-- Sessão Cafés -->
+  <section>
+    <h2>Cafés</h2>
+    <div class="carrossel">
+      <div class="item">
+        <img src="assets/imagens/cappuccino.jpg" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+        <p>R$12,90</p>
+      </div>
+      <div class="item">
+        <img src="assets/imagens/cafe_americano.jpg" alt="Americano">
+        <h3>Americano</h3>
+        <p>R$7,80</p>
+      </div>
+      <div class="item">
+        <img src="assets/imagens/espresso.jpg" alt="Espresso">
+        <h3>Espresso</h3>
+        <p>R$9,10</p>
+      </div>
+      <div class="item">
+        <img src="assets/imagens/con_panna.jpg" alt="Con Panna">
+        <h3>Con Panna</h3>
+        <p>R$15,50</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sessão Bebidas -->
+  <section>
+    <h2>Bebidas</h2>
+    <div class="carrossel">
+      <div class="item">
+        <img src="assets/imagens/toddy.jpg" alt="Toddy">
+        <h3>Toddy</h3>
+        <p>R$6,49</p>
+      </div>
+      <div class="item">
+        <img src="assets/imagens/coca_zero.jpg" alt="Coca-Cola Zero">
+        <h3>Coca-Cola Zero</h3>
+        <p>R$6,00</p>
+      </div>
+      <div class="item">
+        <img src="assets/imagens/suco_natural.jpg" alt="Suco Natural">
+        <h3>Suco Natural</h3>
+        <p>R$19,79</p>
+      </div>
+      <div class="item">
+        <img src="assets/imagens/leite.jpg" alt="Leite">
+        <h3>Leite</h3>
+        <p>R$4,95</p>
+      </div>
